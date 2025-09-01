@@ -1,0 +1,101 @@
+1
+Software Engineer
+Tech Solutions Inc
+Karachi
+Bachelor's
+Develop and maintain software applications. Strong problem-solving skills required.
+3
+Java
+Python
+SQL
+2
+Data Analyst
+Data Insights Ltd
+Lahore
+Bachelor's
+Analyze complex data sets and provide insights. Experience with data visualization tools preferred.
+4
+Python
+Data Analysis
+SQL
+Machine Learning
+3
+Web Developer
+Digital Creations
+Islamabad
+Intermediate
+Front-end development using modern frameworks. Creative mindset required.
+3
+HTML/CSS
+JavaScript
+React
+4
+Network Administrator
+Connect Systems
+Karachi
+Bachelor's
+Maintain and troubleshoot network infrastructure. Certifications are a plus.
+3
+Linux
+AWS
+Docker
+5
+Marketing Manager
+Brand Builders
+Lahore
+Bachelor's
+Develop and execute marketing strategies. Leadership experience required.
+2
+Digital Marketing
+Data Analysis
+6
+Graphic Designer
+Creative Minds
+Islamabad
+Intermediate
+Create visual content for digital and print media. Portfolio required.
+3
+Adobe Photoshop
+HTML/CSS
+Angular
+7
+DevOps Engineer
+Cloud Technologies
+Karachi
+Master's
+Implement CI/CD pipelines and cloud infrastructure. Automation skills required.
+4
+AWS
+Docker
+Git
+Linux
+8
+Content Writer
+Wordsmiths
+Lahore
+Bachelor's
+Create engaging written content for various platforms. SEO knowledge preferred.
+2
+Content Writing
+SEO
+9
+Mobile App Developer
+App Innovators
+Islamabad
+Bachelor's
+Develop cross-platform mobile applications. Published apps are a plus.
+3
+JavaScript
+React
+Node.js
+10
+Cybersecurity Specialist
+Secure Systems
+Karachi
+Master's
+Protect systems from cyber threats. Certifications required.
+4
+Linux
+AWS
+Docker
+Machine Learning
